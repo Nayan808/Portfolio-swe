@@ -20,7 +20,7 @@
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#achievements">Achievements</a></li>
-        <li><a href="nayanHore_Ai_Engineer%20(1).pdf" target="_blank" class="btn-resume">Resume</a></li>
+        <li><a href="nayanHore_Ai_Engineer%20(2).pdf" target="_blank" class="btn-resume">Resume</a></li>
       </ul>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu">
         <span></span><span></span><span></span>
@@ -32,7 +32,7 @@
         <li><a href="#projects">Projects</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#achievements">Achievements</a></li>
-        <li><a href="nayanHore_Ai_Engineer%20(1).pdf" target="_blank">Resume</a></li>
+        <li><a href="nayanHore_Ai_Engineer%20(2).pdf" target="_blank">Resume</a></li>
       </ul>
     </div>
   </header>
@@ -45,10 +45,12 @@
         <h1 class="hero-name">Nayan Hore<span class="dot">.</span></h1>
         <p class="hero-tagline">I like to build things that actually work — and sometimes, things that go viral.</p>
         <p class="hero-bio">
-          AI Engineer &amp; Full-Stack Builder based in Nagpur, India. I specialize in
-          <strong>Python</strong>, <strong>FastAPI</strong>, <strong>React/Next.js</strong>, and
-          <strong>LLM-powered applications</strong> — RAG pipelines, AI agents, and async data pipelines.
-          Currently an AI Engineer at <a href="#work" class="inline-link">Addinfi Pvt. Ltd.</a>.
+          AI Engineer with 1 year of experience building and deploying <strong>LLM-powered and automation
+          systems</strong> using <strong>Python</strong> (FastAPI, Django, Flask) and <strong>React.js/Next.js</strong>.
+          Built <a href="#projects" class="inline-link">WhatMyRank</a>, a Google Business Profile audit platform that
+          cut audit time from 4 hours to under 60 seconds (architecture published in IJTSRD, 2026). Skilled in LLM APIs
+          (OpenAI, Claude), RAG, prompt engineering, async data pipelines, and n8n workflow automation.
+          Currently an AI Engineer at <a href="#work" class="inline-link">Addinfi Pvt. Ltd.</a> · 🏆 2× Hackathon Winner.
         </p>
         <div class="hero-socials">
           <a href="https://github.com/Nayan808" target="_blank" class="social-link" aria-label="GitHub">
@@ -74,7 +76,7 @@
         <div class="badge">Docker</div>
         <div class="badge">Claude API</div>
         <div class="badge">PostgreSQL</div>
-        <div class="badge">AWS</div>
+        <div class="badge">n8n</div>
       </div>
     </section>
 
@@ -93,23 +95,23 @@
                 <span class="job-location">Nagpur, India</span>
               </div>
             </div>
-            <span class="job-date">Jun 2026 – Dec 2026</span>
+            <span class="job-date">Jun 2026 – Present</span>
           </div>
           <ul class="job-bullets">
             <li>
-              Developed <strong>Bedtime Stories</strong>, a full-stack story-reading app (Flask + React.js) delivering
-              text and voice narration via the Web Speech API, deployed on Vercel.
+              Built a <strong>Leads Scraper</strong> in Python on the <strong>Google Places API</strong> that automates
+              large-scale business lead collection and structured export, replacing manual lead research.
             </li>
             <li>
-              Built a <strong>Leads Scraper</strong> that collects business lead data at scale through the
-              <strong>Google Places API</strong>, automating lead generation and replacing manual search.
+              Built and deployed <strong>Bedtime Stories</strong>, a full-stack <strong>Flask + React.js</strong>
+              story-reading app with text and voice narration via the <strong>Web Speech API (TTS)</strong>, deployed on
+              <strong>Vercel</strong>.
             </li>
           </ul>
           <div class="job-tags">
             <span class="tag">Python</span>
             <span class="tag">Flask</span>
             <span class="tag">React.js</span>
-            <span class="tag">Web Speech API</span>
             <span class="tag">Google Places API</span>
             <span class="tag">Vercel</span>
           </div>
@@ -129,15 +131,20 @@
           </div>
           <ul class="job-bullets">
             <li>
-              Deployed <strong>WhatMyRank</strong>, a Google Business Profile auditing platform (Django + Next.js) that
-              automated data extraction and analysis, reducing manual audit time from <strong>4 hours to under 60
-              seconds</strong>; published architecture in IJTSRD (2026).
+              Built and deployed <strong>WhatMyRank (GMB Forensic Auditor)</strong>, a Google Business Profile auditing
+              platform (<strong>Django REST Framework + Next.js</strong>) that reduced manual audit time from
+              <strong>4 hours to under 60 seconds (240× faster)</strong>.
+            </li>
+            <li>
+              Designed <strong>async data pipelines</strong> (Python asyncio, async HTTP) with rule-based parsing,
+              orchestrated through <strong>n8n</strong> workflows, to automate profile data extraction and analysis.
             </li>
           </ul>
           <div class="job-tags">
-            <span class="tag">Django</span>
+            <span class="tag">Django REST Framework</span>
             <span class="tag">Next.js</span>
-            <span class="tag">Python</span>
+            <span class="tag">asyncio</span>
+            <span class="tag">n8n</span>
           </div>
         </article>
       </div>
@@ -151,8 +158,8 @@
         <article class="project-card">
           <div class="project-header">
             <div>
-              <h3 class="project-name">GMB Forensic Auditor</h3>
-              <p class="project-stack">Python · Next.js · Async HTTP · n8n</p>
+              <h3 class="project-name">WhatMyRank <span class="role-type">(GMB Forensic Auditor)</span></h3>
+              <p class="project-stack">Python · Django REST Framework · Next.js · asyncio · n8n</p>
             </div>
             <div class="project-links">
               <a href="https://github.com/Nayan808/gmb-audit-pro" target="_blank" class="icon-link" aria-label="GitHub">
@@ -165,44 +172,10 @@
           </div>
           <p class="project-desc">
             Automated audit engine for Google Business Profiles using async data pipelines and rule-based parsing,
-            orchestrated via n8n, with a Next.js dashboard.
+            orchestrated via n8n workflows; produces a complete profile audit in <strong>under 60 seconds</strong>.
+            Architecture published as a research paper, "GMB Forensic Auditor using n8n Automations", in IJTSRD (2026).
           </p>
           <div class="project-badge paper">📄 Published in IJTSRD, 2026</div>
-        </article>
-
-        <article class="project-card">
-          <div class="project-header">
-            <div>
-              <h3 class="project-name">RAG Document Q&amp;A</h3>
-              <p class="project-stack">Python · FastAPI · PostgreSQL/pgvector · OpenAI · Docker</p>
-            </div>
-          </div>
-          <p class="project-desc">
-            Retrieval-Augmented Generation API that parses and chunks PDF documents, generates OpenAI embeddings, and
-            runs vector similarity search via PostgreSQL/pgvector (Supabase) to deliver LLM-grounded, source-cited
-            answers.
-          </p>
-        </article>
-
-        <article class="project-card">
-          <div class="project-header">
-            <div>
-              <h3 class="project-name">Bedtime Stories</h3>
-              <p class="project-stack">Python · Flask · React.js · Web Speech API</p>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Nayan808/bedtime-stories" target="_blank" class="icon-link" aria-label="GitHub">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.418 2.865 8.166 6.839 9.489.5.092.682-.217.682-.482 0-.237-.009-.868-.013-1.703-2.782.604-3.369-1.341-3.369-1.341-.454-1.154-1.11-1.461-1.11-1.461-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.268 2.75 1.026A9.578 9.578 0 0 1 12 6.836a9.59 9.59 0 0 1 2.504.337c1.909-1.294 2.747-1.026 2.747-1.026.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.579.688.481C19.138 20.163 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
-              </a>
-              <a href="https://stories-bedtime.vercel.app" target="_blank" class="icon-link" aria-label="Live">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-              </a>
-            </div>
-          </div>
-          <p class="project-desc">
-            Full-stack story-reading app with Python/Flask backend and React.js frontend delivering text + voice via
-            Web Speech API (TTS). Deployed on Vercel.
-          </p>
         </article>
 
       </div>
@@ -213,27 +186,50 @@
       <h2 class="section-title">Skills</h2>
       <div class="skills-table">
         <div class="skill-row">
+          <span class="skill-label">AI / LLM</span>
+          <div class="skill-chips">
+            <span class="chip highlight">✦ OpenAI API</span>
+            <span class="chip highlight">✦ Claude API</span>
+            <span class="chip highlight">✦ RAG</span>
+            <span class="chip highlight">✦ LangChain</span>
+            <span class="chip highlight">✦ Vector Embeddings</span>
+            <span class="chip highlight">✦ Semantic Search</span>
+            <span class="chip highlight">✦ pgvector</span>
+            <span class="chip highlight">✦ Prompt Engineering</span>
+          </div>
+        </div>
+        <div class="skill-row">
           <span class="skill-label">Languages</span>
           <div class="skill-chips">
             <span class="chip"><i class="devicon-python-plain colored"></i> Python</span>
             <span class="chip"><i class="devicon-javascript-plain colored"></i> JavaScript</span>
             <span class="chip"><i class="devicon-typescript-plain colored"></i> TypeScript</span>
             <span class="chip"><i class="devicon-postgresql-plain colored"></i> SQL</span>
+            <span class="chip"><i class="devicon-bash-plain"></i> Bash</span>
             <span class="chip"><i class="devicon-html5-plain colored"></i> HTML</span>
             <span class="chip"><i class="devicon-css3-plain colored"></i> CSS</span>
-            <span class="chip"><i class="devicon-bash-plain"></i> Bash</span>
           </div>
         </div>
         <div class="skill-row">
-          <span class="skill-label">Python</span>
+          <span class="skill-label">Backend</span>
           <div class="skill-chips">
             <span class="chip"><i class="devicon-fastapi-plain colored"></i> FastAPI</span>
-            <span class="chip"><i class="devicon-django-plain colored"></i> Django REST</span>
+            <span class="chip"><i class="devicon-django-plain colored"></i> Django REST Framework</span>
             <span class="chip"><i class="devicon-flask-plain"></i> Flask</span>
-            <span class="chip"><i class="devicon-playwright-plain colored"></i> Playwright</span>
-            <span class="chip"><i class="devicon-pandas-plain colored"></i> Pandas</span>
+            <span class="chip"><i class="devicon-nodejs-plain colored"></i> Node.js</span>
+            <span class="chip"><i class="devicon-express-original"></i> Express.js</span>
+            <span class="chip">REST APIs</span>
             <span class="chip">asyncio</span>
-            <span class="chip">LangChain</span>
+          </div>
+        </div>
+        <div class="skill-row">
+          <span class="skill-label">Databases &amp; Data</span>
+          <div class="skill-chips">
+            <span class="chip"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
+            <span class="chip"><i class="devicon-supabase-plain colored"></i> Supabase</span>
+            <span class="chip"><i class="devicon-mongodb-plain colored"></i> MongoDB</span>
+            <span class="chip">Vector Databases</span>
+            <span class="chip"><i class="devicon-pandas-plain colored"></i> Pandas</span>
           </div>
         </div>
         <div class="skill-row">
@@ -242,58 +238,19 @@
             <span class="chip"><i class="devicon-react-original colored"></i> React.js</span>
             <span class="chip"><i class="devicon-nextjs-plain"></i> Next.js</span>
             <span class="chip"><i class="devicon-tailwindcss-plain colored"></i> Tailwind CSS</span>
-            <span class="chip"><i class="devicon-react-original colored"></i> React Hooks</span>
-            <span class="chip">SSR</span>
-            <span class="chip">Responsive Design</span>
           </div>
         </div>
         <div class="skill-row">
-          <span class="skill-label">Backend &amp; DBs</span>
+          <span class="skill-label">DevOps &amp; Tools</span>
           <div class="skill-chips">
-            <span class="chip"><i class="devicon-nodejs-plain colored"></i> Node.js</span>
-            <span class="chip"><i class="devicon-express-original"></i> Express.js</span>
-            <span class="chip"><i class="devicon-postgresql-plain colored"></i> PostgreSQL</span>
-            <span class="chip"><i class="devicon-mongodb-plain colored"></i> MongoDB</span>
-            <span class="chip"><i class="devicon-supabase-plain colored"></i> Supabase</span>
-            <span class="chip">REST APIs</span>
-            <span class="chip">Vector DBs</span>
-          </div>
-        </div>
-        <div class="skill-row">
-          <span class="skill-label">AI / LLM</span>
-          <div class="skill-chips">
-            <span class="chip highlight">✦ Claude API</span>
-            <span class="chip highlight">✦ OpenAI API</span>
-            <span class="chip highlight">✦ LangChain</span>
-            <span class="chip highlight">✦ RAG</span>
-            <span class="chip highlight">✦ Prompt Engineering</span>
-            <span class="chip highlight">✦ AI Agents</span>
-            <span class="chip highlight">✦ Vector Embeddings</span>
-            <span class="chip highlight">✦ Semantic Search</span>
-            <span class="chip highlight">✦ Fine-Tuning</span>
-            <span class="chip highlight">✦ MLOps / LLMOps</span>
-            <span class="chip highlight">✦ Model Evaluation</span>
-          </div>
-        </div>
-        <div class="skill-row">
-          <span class="skill-label">ML Frameworks</span>
-          <div class="skill-chips">
-            <span class="chip"><i class="devicon-pytorch-original colored"></i> PyTorch</span>
-            <span class="chip"><i class="devicon-tensorflow-original colored"></i> TensorFlow</span>
-            <span class="chip"><i class="devicon-pandas-plain colored"></i> Pandas</span>
-          </div>
-        </div>
-        <div class="skill-row">
-          <span class="skill-label">DevOps</span>
-          <div class="skill-chips">
-            <span class="chip"><i class="devicon-git-plain colored"></i> Git</span>
             <span class="chip"><i class="devicon-docker-plain colored"></i> Docker</span>
+            <span class="chip"><i class="devicon-git-plain colored"></i> Git</span>
+            <span class="chip"><i class="devicon-github-plain"></i> GitHub Actions (CI/CD)</span>
             <span class="chip"><i class="devicon-linux-plain colored"></i> Linux</span>
             <span class="chip"><i class="devicon-vercel-plain"></i> Vercel</span>
-            <span class="chip"><i class="devicon-amazonwebservices-plain-wordmark colored"></i> AWS</span>
-            <span class="chip"><i class="devicon-github-plain"></i> GitHub Actions</span>
-            <span class="chip"><i class="devicon-postman-plain colored"></i> Postman</span>
             <span class="chip">n8n</span>
+            <span class="chip"><i class="devicon-playwright-plain colored"></i> Playwright</span>
+            <span class="chip"><i class="devicon-postman-plain colored"></i> Postman</span>
           </div>
         </div>
       </div>
@@ -306,7 +263,7 @@
         <div class="achievement-item">
           <div class="achievement-icon">🏆</div>
           <div class="achievement-body">
-            <h3 class="achievement-title">Hackathon Winner</h3>
+            <h3 class="achievement-title">Hackathon Winner (2×)</h3>
             <p class="achievement-desc">1st Place — Inter-College Webezy Hackathon (District Level). 1st Place — Bug-Bounty Hackathon. 3rd Place — College-Level Website Making Competition.</p>
           </div>
         </div>
@@ -321,7 +278,7 @@
           <div class="achievement-icon">⭐</div>
           <div class="achievement-body">
             <h3 class="achievement-title">HackerRank 5-Star</h3>
-            <p class="achievement-desc">5-Star rating in both SQL and Python on HackerRank.</p>
+            <p class="achievement-desc">5-Star rating in both Python and SQL on HackerRank.</p>
           </div>
         </div>
         <div class="achievement-item">
