@@ -1,0 +1,90 @@
+\documentclass{resume}
+\usepackage[left=0.45in,top=0.28in,right=0.45in,bottom=0.28in]{geometry}
+\usepackage{fontawesome5}
+\usepackage[colorlinks=true, urlcolor=blue, linkcolor=blue]{hyperref}
+\usepackage{enumitem}
+% Make the PDF's text machine-readable for ATS parsers (fixes ligatures like "fi" in "Addinfi")
+\input{glyphtounicode}
+\pdfgentounicode=1
+\newcommand{\tab}[1]{\hspace{.2667\textwidth}\rlap{#1}}
+\newcommand{\itab}[1]{\hspace{0em}\rlap{#1}}
+\name{Nayan Hore}
+\address{(+91) 9022035808 \textbar\ \href{mailto:nnhore31@gmail.com}{nnhore31@gmail.com} \textbar\ Maharashtra, India}
+\address{\textbf{2$\times$ Hackathon Winner} \textbar\ \href{https://github.com/Nayan808}{github.com/Nayan808} \textbar\ \href{https://www.linkedin.com/in/nayan-hore-a6391823b/}{linkedin.com/in/nayan-hore-a6391823b} \textbar\ \href{https://nayanhore.xyz}{nayanhore.xyz}}
+\begin{document}
+
+%------------EXPERIENCE------------
+\begin{rSection}{EXPERIENCE}
+\vspace{-0.3em}
+\textbf{Hyped} $|$ {\small AI launch-video platform, \href{https://hyped.video}{hyped.video}} \hfill {\small Nagpur, India} \\
+\textbf{AI Engineer} \hfill Jun 2026 -- Present
+\vspace{-4pt}
+\begin{itemize}[leftmargin=1.2em, itemsep=0pt, topsep=0pt, parsep=0pt, partopsep=0pt]
+  \item Part of a \textbf{5-member team} building \textbf{Hyped}, an AI platform that turns a website or GitHub repo into a launch video in minutes using an \textbf{AI agent} for scripting, \textbf{AI voiceover} (6 voices) and auto-captions.
+  \item Shipped small features and fixes across the product, such as \textbf{18 caption styles}, MP4 exports in \textbf{4 aspect ratios} (16:9, 9:16, 1:1, 4:5) and auto-generated share copy for X, LinkedIn and Product Hunt.
+  \item Tested and refined \textbf{AI agent} outputs (scripts and prompt-based edits) to improve consistency of the generated videos.
+\end{itemize}
+
+\vspace{4pt}
+\textbf{Addinfi Pvt. Ltd.} \hfill {\small India} \\
+\textbf{AI Engineer (Intern $\rightarrow$ Full-Time)} $|$ {\small Python, Django, Flask, Next.js, asyncio, n8n, Places API} \hfill Dec 2025 -- Jun 2026
+\vspace{-4pt}
+\begin{itemize}[leftmargin=1.2em, itemsep=0pt, topsep=0pt, parsep=0pt, partopsep=0pt]
+  \item Engineered and deployed \textbf{WhatMyRank (GMB Forensic Auditor)}, a Google Business Profile auditing platform (\textbf{Django REST Framework + Next.js}) that reduced manual audit time from \textbf{4 hours to under 60 seconds (240$\times$ faster)}.
+  \item Developed a \textbf{Leads Scraper} in Python on the \textbf{Google Places API} that automates large-scale business lead collection and structured export, replacing manual lead research.
+\end{itemize}
+\end{rSection}
+\vspace{-0.5em}
+
+%------------PROJECTS------------
+\begin{rSection}{PROJECTS}
+\vspace{-3pt}
+\textbf{WhatMyRank (GMB Forensic Auditor)} $|$ {\small Python, Django REST Framework, Next.js, asyncio, n8n} \hfill \href{https://github.com/Nayan808/gmb-audit-pro}{{\small GitHub}} \textbar\ \href{https://whatmyrank.com}{{\small Live}}
+\vspace{-4pt}
+\begin{itemize}[leftmargin=1.2em, itemsep=0pt, topsep=0pt, parsep=0pt, partopsep=0pt]
+  \item End-to-end audit engine for \textbf{Google Business Profiles}, live in production at \textbf{whatmyrank.com} and open-sourced on GitHub.
+  \item Built \textbf{async data pipelines} (Python asyncio, async HTTP) that fetch profile and competitor data in parallel, with rule-based scoring orchestrated through \textbf{n8n} workflows.
+  \item Architecture published as a research paper, ``GMB Forensic Auditor using n8n Automations'', in \textbf{IJTSRD (2026)}.
+\end{itemize}
+\end{rSection}
+\vspace{-0.7em}
+
+%------------SKILLS------------
+\begin{rSection}{TECHNICAL SKILLS}
+\vspace{-0.3em}
+\begin{itemize}[leftmargin=1.2em, itemsep=1pt, topsep=0pt, parsep=0pt, partopsep=0pt]
+  \item \textbf{AI / LLM:} OpenAI API, Claude API, RAG, LangChain, Vector Embeddings, Semantic Search, pgvector, Prompt Engineering
+  \item \textbf{Languages:} Python, JavaScript, TypeScript, SQL, Bash, HTML, CSS
+  \item \textbf{Backend:} FastAPI, Django REST Framework, Flask, Node.js, Express.js, REST APIs, asyncio
+  \item \textbf{Databases \& Data:} PostgreSQL, Supabase, MongoDB, Vector Databases, Pandas
+  \item \textbf{Frontend:} React.js, Next.js, Tailwind CSS
+  \item \textbf{DevOps \& Tools:} Docker, Git, GitHub Actions (CI/CD), Linux, Vercel, n8n, Playwright, Postman
+\end{itemize}
+\end{rSection}
+\vspace{-0.7em}
+
+%------------ACHIEVEMENTS------------
+\begin{rSection}{ACHIEVEMENTS}
+\vspace{-0.3em}
+\begin{itemize}[leftmargin=1.2em, itemsep=0pt, topsep=0pt, parsep=0pt, partopsep=0pt]
+  \item \textbf{Hackathon Winner (2$\times$)}: 1st Place, Inter-College Webezy Hackathon (District Level); 1st Place, Bug-Bounty Hackathon; 3rd Place, College-Level Website Making Competition.
+  \item \textbf{Published Research Paper}: ``GMB Forensic Auditor using n8n Automations'', IJTSRD, 2026.
+  \item \textbf{HackerRank 5-Star} in Python and SQL; Open-Source Contributor, GirlScript Summer of Code (GSSoC).
+\end{itemize}
+\end{rSection}
+\vspace{-0.7em}
+
+%------------EDUCATION------------
+\begin{rSection}{EDUCATION}
+\vspace{-0.3em}
+\textbf{G. H. Raisoni Skill Tech University} \hfill India \\
+Master of \textbf{Computer Applications (MCA)} \hfill 2024 -- 2026 \\
+CGPA: 8.14 / 10.0
+
+\vspace{3pt}
+\textbf{Rashtrasant Tukadoji Maharaj Nagpur University (RTMNU)} \hfill India \\
+Bachelor of \textbf{Commerce and Computer Application} \hfill 2021 -- 2024 \\
+CGPA: 8.99 / 10.0
+\end{rSection}
+
+\end{document}
